@@ -1,0 +1,7 @@
+# Versions the notebooks were last run with; newer versions are expected to work.
+brian2>=2.5,<3          # tested with 2.8.0.4
+numpy>=1.22,<2          # tested with 1.24.4
+scipy>=1.8              # tested with 1.10.1
+matplotlib>=3.5         # tested with 3.7.2
+pandas>=1.4             # tested with 1.4.3
+jupyter

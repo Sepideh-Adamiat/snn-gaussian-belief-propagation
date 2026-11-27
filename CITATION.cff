@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the accompanying paper."
+title: "A spiking neural network implementation of Gaussian belief propagation"
+authors:
+  - family-names: Adamiat
+    given-names: Sepideh
+    orcid: "https://orcid.org/0009-0009-7269-1596"
+  - family-names: Kouw
+    given-names: Wouter M.
+    orcid: "https://orcid.org/0000-0002-0547-4817"
+  - family-names: de Vries
+    given-names: Bert
+    orcid: "https://orcid.org/0000-0003-0839-174X"
+license: MIT
+preferred-citation:
+  type: article
+  title: "A spiking neural network implementation of Gaussian belief propagation"
+  authors:
+    - family-names: Adamiat
+      given-names: Sepideh
+    - family-names: Kouw
+      given-names: Wouter M.
+    - family-names: de Vries
+      given-names: Bert
+  journal: "Neuromorphic Computing and Engineering"
+  volume: 6
+  start: "024021"
+  year: 2026
+  doi: "10.1088/2634-4386/ae6f46"
